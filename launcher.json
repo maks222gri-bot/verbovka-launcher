@@ -1,0 +1,7 @@
+{
+  "apiUrl": "https://maks222gri-bot.github.io/verbovka-launcher/api.json",
+  "apiMirrorUrl": "https://maks222gri-bot.github.io/verbovka-launcher/api.json",
+  "releaseUrl": "https://maks222gri-bot.github.io/verbovka-launcher/latest.json",
+  "releaseMirrorUrl": "https://maks222gri-bot.github.io/verbovka-launcher/latest.json",
+  "arguments": "-amazing -c -h {host} -p {port} -n {nickname} --launcher"
+}
