@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "servers": [
+    {
+      "id": 1,
+      "name": "Verbovka",
+      "host": "94.23.168.153",
+      "port": 2111,
+      "maxOnline": 100
+    }
+  ],
+  "links": {
+    "website": "https://maks222gri-bot.github.io/verbovka-launcher/"
+  },
+  "news": [],
+  "events": [],
+  "forumAvailable": false
+}
