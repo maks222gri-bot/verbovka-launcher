@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
+  "runtime": {
+    "schemaVersion": 1,
+    "launchProfile": "aggstarter-moon-v1",
+    "stageManifestUrl": "https://2.27.12.25/stage/manifest.json",
+    "stageMirrorManifestUrl": "https://s3.regru.cloud/gomazing-game-mirror/stage/manifest.json",
+    "gameManifestUrl": "https://150.241.92.111/game/manifest.json",
+    "gameMirrorManifestUrl": "https://s3.regru.cloud/gomazing-game-mirror/game/manifest.json",
+    "componentBaseUrl": "https://150.241.92.111/runtime/",
+    "componentMirrorBaseUrl": "https://s3.regru.cloud/gomazing-game-mirror/runtime/",
+    "apiRefreshSeconds": 180,
+    "queryIntervalSeconds": 15
+  },
   "servers": [
     {
-      "id": 1,
+      "id": 8401885,
       "name": "Verbovka",
       "host": "94.23.168.153",
       "port": 2111,
